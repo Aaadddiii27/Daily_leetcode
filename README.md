@@ -70,6 +70,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 61 | Rotate List | [View](LinkedList/61_Rotate%20List.cpp) |
 | 143 | Reorder List | [View](LinkedList/143_Reorder%20List.cpp) |
 | 142 | Linked List Cycle II | [View](LinkedList/142_Linked%20List%20Cycle%20II.cpp) |
+| 148 | Sort List | [View](LinkedList/148_Sort%20List.cpp) |
+| 86 | Partition List | [View](LinkedList/86_Partition%20List.cpp) |
+| 25 | Reverse Nodes in k-Group | [View](LinkedList/25_Reverse%20Nodes%20in%20k-Group.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
