@@ -73,6 +73,16 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 148 | Sort List | [View](LinkedList/148_Sort%20List.cpp) |
 | 86 | Partition List | [View](LinkedList/86_Partition%20List.cpp) |
 | 25 | Reverse Nodes in k-Group | [View](LinkedList/25_Reverse%20Nodes%20in%20k-Group.cpp) |
+## Binary Tree
+
+| # | Problem | Solution |
+|---|---|---|
+| 104 | Maximum Depth of Binary Tree | [View](BinaryTree/104_Maximum%20Depth%20of%20Binary%20Tree.cpp) |
+| 100 | Same Tree | [View](BinaryTree/100_Same%20Tree.cpp) |
+| 226 | Invert Binary Tree | [View](BinaryTree/226_Invert%20Binary%20Tree.cpp) |
+| 94 | Binary Tree Inorder Traversal | [View](BinaryTree/94_Binary%20Tree%20Inorder%20Traversal.cpp) |
+| 144 | Binary Tree Preorder Traversal | [View](BinaryTree/144_Binary%20Tree%20Preorder%20Traversal.cpp) |
+| 145 | Binary Tree Postorder Traversal | [View](BinaryTree/145_Binary%20Tree%20Postorder%20Traversal.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
