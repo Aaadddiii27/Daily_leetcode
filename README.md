@@ -83,6 +83,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 94 | Binary Tree Inorder Traversal | [View](BinaryTree/94_Binary%20Tree%20Inorder%20Traversal.cpp) |
 | 144 | Binary Tree Preorder Traversal | [View](BinaryTree/144_Binary%20Tree%20Preorder%20Traversal.cpp) |
 | 145 | Binary Tree Postorder Traversal | [View](BinaryTree/145_Binary%20Tree%20Postorder%20Traversal.cpp) |
+| 102 | Binary Tree Level Order Traversal | [View](BinaryTree/102_Binary%20Tree%20Level%20Order%20Traversal.cpp) |
+| 111 | Minimum Depth of Binary Tree | [View](BinaryTree/111_Minimum%20Depth%20of%20Binary%20Tree.cpp) |
+| 101 | Symmetric Tree | [View](BinaryTree/101_Symmetric%20Tree.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
