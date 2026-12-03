@@ -1,0 +1,20 @@
+﻿// Problem: 112 - Path Sum
+// Example: [5,4,8,11,null,13,4,7,2,null,null,null,1], targetSum = 22 -> true
+
+class Solution {
+public:
+    bool hasPathSum(TreeNode* root, int targetSum) {
+        if (root == nullptr) {
+            return false;
+        }
+
+        targetSum -= root->val;
+
+        if (root->left == nullptr && root->right == nullptr) {
+            return targetSum == 0;
+        }
+
+        return hasPathSum(root->left, targetSum) ||
+               hasPathSum(root->right, targetSum);
+    }
+};

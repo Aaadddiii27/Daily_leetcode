@@ -86,6 +86,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 102 | Binary Tree Level Order Traversal | [View](BinaryTree/102_Binary%20Tree%20Level%20Order%20Traversal.cpp) |
 | 111 | Minimum Depth of Binary Tree | [View](BinaryTree/111_Minimum%20Depth%20of%20Binary%20Tree.cpp) |
 | 101 | Symmetric Tree | [View](BinaryTree/101_Symmetric%20Tree.cpp) |
+| 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
+| 543 | Diameter of Binary Tree | [View](BinaryTree/543_Diameter%20of%20Binary%20Tree.cpp) |
+| 110 | Balanced Binary Tree | [View](BinaryTree/110_Balanced%20Binary%20Tree.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
