@@ -89,6 +89,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
 | 543 | Diameter of Binary Tree | [View](BinaryTree/543_Diameter%20of%20Binary%20Tree.cpp) |
 | 110 | Balanced Binary Tree | [View](BinaryTree/110_Balanced%20Binary%20Tree.cpp) |
+| 113 | Path Sum II | [View](BinaryTree/113_Path%20Sum%20II.cpp) |
+| 257 | Binary Tree Paths | [View](BinaryTree/257_Binary%20Tree%20Paths.cpp) |
+| 617 | Merge Two Binary Trees | [View](BinaryTree/617_Merge%20Two%20Binary%20Trees.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
