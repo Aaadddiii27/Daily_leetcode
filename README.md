@@ -92,6 +92,12 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 113 | Path Sum II | [View](BinaryTree/113_Path%20Sum%20II.cpp) |
 | 257 | Binary Tree Paths | [View](BinaryTree/257_Binary%20Tree%20Paths.cpp) |
 | 617 | Merge Two Binary Trees | [View](BinaryTree/617_Merge%20Two%20Binary%20Trees.cpp) |
+| 404 | Sum of Left Leaves | [View](BinaryTree/404_Sum%20of%20Left%20Leaves.cpp) |
+| 572 | Subtree of Another Tree | [View](BinaryTree/572_Subtree%20of%20Another%20Tree.cpp) |
+| 236 | Lowest Common Ancestor of a Binary Tree | [View](BinaryTree/236_Lowest%20Common%20Ancestor%20of%20a%20Binary%20Tree.cpp) |
+| 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
+| 513 | Find Bottom Left Tree Value | [View](BinaryTree/513_Find%20Bottom%20Left%20Tree%20Value.cpp) |
+| 199 | Binary Tree Right Side View | [View](BinaryTree/199_Binary%20Tree%20Right%20Side%20View.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
