@@ -98,6 +98,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
 | 513 | Find Bottom Left Tree Value | [View](BinaryTree/513_Find%20Bottom%20Left%20Tree%20Value.cpp) |
 | 199 | Binary Tree Right Side View | [View](BinaryTree/199_Binary%20Tree%20Right%20Side%20View.cpp) |
+| 700 | Search in a Binary Search Tree | [View](BinaryTree/700_Search%20in%20a%20Binary%20Search%20Tree.cpp) |
+| 701 | Insert into a Binary Search Tree | [View](BinaryTree/701_Insert%20into%20a%20Binary%20Search%20Tree.cpp) |
+| 98 | Validate Binary Search Tree | [View](BinaryTree/98_Validate%20Binary%20Search%20Tree.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
