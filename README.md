@@ -101,6 +101,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 700 | Search in a Binary Search Tree | [View](BinaryTree/700_Search%20in%20a%20Binary%20Search%20Tree.cpp) |
 | 701 | Insert into a Binary Search Tree | [View](BinaryTree/701_Insert%20into%20a%20Binary%20Search%20Tree.cpp) |
 | 98 | Validate Binary Search Tree | [View](BinaryTree/98_Validate%20Binary%20Search%20Tree.cpp) |
+| 230 | Kth Smallest Element in a BST | [View](BinaryTree/230_Kth%20Smallest%20Element%20in%20a%20BST.cpp) |
+| 235 | Lowest Common Ancestor of a BST | [View](BinaryTree/235_Lowest%20Common%20Ancestor%20of%20a%20BST.cpp) |
+| 450 | Delete Node in a BST | [View](BinaryTree/450_Delete%20Node%20in%20a%20BST.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
