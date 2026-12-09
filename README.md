@@ -104,6 +104,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 230 | Kth Smallest Element in a BST | [View](BinaryTree/230_Kth%20Smallest%20Element%20in%20a%20BST.cpp) |
 | 235 | Lowest Common Ancestor of a BST | [View](BinaryTree/235_Lowest%20Common%20Ancestor%20of%20a%20BST.cpp) |
 | 450 | Delete Node in a BST | [View](BinaryTree/450_Delete%20Node%20in%20a%20BST.cpp) |
+| 103 | Binary Tree Zigzag Level Order Traversal | [View](BinaryTree/103_Binary%20Tree%20Zigzag%20Level%20Order%20Traversal.cpp) |
+| 515 | Find Largest Value in Each Tree Row | [View](BinaryTree/515_Find%20Largest%20Value%20in%20Each%20Tree%20Row.cpp) |
+| 662 | Maximum Width of Binary Tree | [View](BinaryTree/662_Maximum%20Width%20of%20Binary%20Tree.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
