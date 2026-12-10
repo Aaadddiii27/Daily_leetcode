@@ -107,6 +107,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 103 | Binary Tree Zigzag Level Order Traversal | [View](BinaryTree/103_Binary%20Tree%20Zigzag%20Level%20Order%20Traversal.cpp) |
 | 515 | Find Largest Value in Each Tree Row | [View](BinaryTree/515_Find%20Largest%20Value%20in%20Each%20Tree%20Row.cpp) |
 | 662 | Maximum Width of Binary Tree | [View](BinaryTree/662_Maximum%20Width%20of%20Binary%20Tree.cpp) |
+| 129 | Sum Root to Leaf Numbers | [View](BinaryTree/129_Sum%20Root%20to%20Leaf%20Numbers.cpp) |
+| 437 | Path Sum III | [View](BinaryTree/437_Path%20Sum%20III.cpp) |
+| 337 | House Robber III | [View](BinaryTree/337_House%20Robber%20III.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
