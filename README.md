@@ -113,6 +113,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 1448 | Count Good Nodes in Binary Tree | [View](BinaryTree/1448_Count%20Good%20Nodes%20in%20Binary%20Tree.cpp) |
 | 863 | All Nodes Distance K in Binary Tree | [View](BinaryTree/863_All%20Nodes%20Distance%20K%20in%20Binary%20Tree.cpp) |
 | 1110 | Delete Nodes And Return Forest | [View](BinaryTree/1110_Delete%20Nodes%20And%20Return%20Forest.cpp) |
+| 105 | Construct Binary Tree from Preorder and Inorder Traversal | [View](BinaryTree/105_Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal.cpp) |
+| 106 | Construct Binary Tree from Inorder and Postorder Traversal | [View](BinaryTree/106_Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal.cpp) |
+| 114 | Flatten Binary Tree to Linked List | [View](BinaryTree/114_Flatten%20Binary%20Tree%20to%20Linked%20List.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
