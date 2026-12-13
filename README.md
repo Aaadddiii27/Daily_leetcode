@@ -116,6 +116,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | [View](BinaryTree/105_Construct%20Binary%20Tree%20from%20Preorder%20and%20Inorder%20Traversal.cpp) |
 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | [View](BinaryTree/106_Construct%20Binary%20Tree%20from%20Inorder%20and%20Postorder%20Traversal.cpp) |
 | 114 | Flatten Binary Tree to Linked List | [View](BinaryTree/114_Flatten%20Binary%20Tree%20to%20Linked%20List.cpp) |
+| 222 | Count Complete Tree Nodes | [View](BinaryTree/222_Count%20Complete%20Tree%20Nodes.cpp) |
+| 958 | Check Completeness of a Binary Tree | [View](BinaryTree/958_Check%20Completeness%20of%20a%20Binary%20Tree.cpp) |
+| 1008 | Construct BST from Preorder Traversal | [View](BinaryTree/1008_Construct%20BST%20from%20Preorder%20Traversal.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
