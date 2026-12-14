@@ -119,6 +119,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 222 | Count Complete Tree Nodes | [View](BinaryTree/222_Count%20Complete%20Tree%20Nodes.cpp) |
 | 958 | Check Completeness of a Binary Tree | [View](BinaryTree/958_Check%20Completeness%20of%20a%20Binary%20Tree.cpp) |
 | 1008 | Construct BST from Preorder Traversal | [View](BinaryTree/1008_Construct%20BST%20from%20Preorder%20Traversal.cpp) |
+| 173 | Binary Search Tree Iterator | [View](BinaryTree/173_Binary%20Search%20Tree%20Iterator.cpp) |
+| 653 | Two Sum IV - Input is a BST | [View](BinaryTree/653_Two%20Sum%20IV%20-%20Input%20is%20a%20BST.cpp) |
+| 99 | Recover Binary Search Tree | [View](BinaryTree/99_Recover%20Binary%20Search%20Tree.cpp) |
 ---
 
 More problems and solutions will be added as I continue practicing.
