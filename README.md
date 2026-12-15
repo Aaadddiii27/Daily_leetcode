@@ -121,7 +121,11 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 1008 | Construct BST from Preorder Traversal | [View](BinaryTree/1008_Construct%20BST%20from%20Preorder%20Traversal.cpp) |
 | 173 | Binary Search Tree Iterator | [View](BinaryTree/173_Binary%20Search%20Tree%20Iterator.cpp) |
 | 653 | Two Sum IV - Input is a BST | [View](BinaryTree/653_Two%20Sum%20IV%20-%20Input%20is%20a%20BST.cpp) |
-| 99 | Recover Binary Search Tree | [View](BinaryTree/99_Recover%20Binary%20Search%20Tree.cpp) |
+| 99 | Recover Binary Search Tree | [View](BinaryTree/99_Recover%20Binary%20Search%20Tree.cpp) | 
+| 116 | Populating Next Right Pointers in Each Node | [View](BinaryTree/116_Populating%20Next%20Right%20Pointers%20in%20Each%20Node.cpp) |
+| 117 | Populating Next Right Pointers in Each Node II | [View](BinaryTree/117_Populating%20Next%20Right%20Pointers%20in%20Each%20Node%20II.cpp) |
+| 968 | Binary Tree Cameras | [View](BinaryTree/968_Binary%20Tree%20Cameras.cpp) |
+
 ---
 
 More problems and solutions will be added as I continue practicing.
