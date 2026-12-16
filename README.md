@@ -125,6 +125,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 116 | Populating Next Right Pointers in Each Node | [View](BinaryTree/116_Populating%20Next%20Right%20Pointers%20in%20Each%20Node.cpp) |
 | 117 | Populating Next Right Pointers in Each Node II | [View](BinaryTree/117_Populating%20Next%20Right%20Pointers%20in%20Each%20Node%20II.cpp) |
 | 968 | Binary Tree Cameras | [View](BinaryTree/968_Binary%20Tree%20Cameras.cpp) |
+| 1372 | Longest ZigZag Path in a Binary Tree | [View](BinaryTree/1372_Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.cpp) |
+| 979 | Distribute Coins in Binary Tree | [View](BinaryTree/979_Distribute%20Coins%20in%20Binary%20Tree.cpp) |
+| 124 | Binary Tree Maximum Path Sum | [View](BinaryTree/124_Binary%20Tree%20Maximum%20Path%20Sum.cpp) |
 
 ---
 
