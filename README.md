@@ -128,6 +128,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 1372 | Longest ZigZag Path in a Binary Tree | [View](BinaryTree/1372_Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree.cpp) |
 | 979 | Distribute Coins in Binary Tree | [View](BinaryTree/979_Distribute%20Coins%20in%20Binary%20Tree.cpp) |
 | 124 | Binary Tree Maximum Path Sum | [View](BinaryTree/124_Binary%20Tree%20Maximum%20Path%20Sum.cpp) |
+| 654 | Maximum Binary Tree | [View](BinaryTree/654_Maximum%20Binary%20Tree.cpp) |
+| 1026 | Maximum Difference Between Node and Ancestor | [View](BinaryTree/1026_Maximum%20Difference%20Between%20Node%20and%20Ancestor.cpp) |
+| 687 | Longest Univalue Path | [View](BinaryTree/687_Longest%20Univalue%20Path.cpp) |
 
 ---
 
