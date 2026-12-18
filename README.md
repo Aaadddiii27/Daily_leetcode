@@ -131,6 +131,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 654 | Maximum Binary Tree | [View](BinaryTree/654_Maximum%20Binary%20Tree.cpp) |
 | 1026 | Maximum Difference Between Node and Ancestor | [View](BinaryTree/1026_Maximum%20Difference%20Between%20Node%20and%20Ancestor.cpp) |
 | 687 | Longest Univalue Path | [View](BinaryTree/687_Longest%20Univalue%20Path.cpp) |
+| 993 | Cousins in Binary Tree | [View](BinaryTree/993_Cousins%20in%20Binary%20Tree.cpp) |
+| 1339 | Maximum Product of Splitted Binary Tree | [View](BinaryTree/1339_Maximum%20Product%20of%20Splitted%20Binary%20Tree.cpp) |
+| 958 | Check Completeness of a Binary Tree | [View](BinaryTree/958_Check%20Completeness%20of%20a%20Binary%20Tree.cpp) |
 
 ---
 

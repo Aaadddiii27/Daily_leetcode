@@ -1,16 +1,6 @@
-﻿/*
-LeetCode 958 - Check Completeness of a Binary Tree
-
-Example:
-Input: root = [1,2,3,4,5,6]
-Output: true
-*/
-
-class Solution {
+﻿class Solution {
 public:
     bool isCompleteTree(TreeNode* root) {
-        if (root == nullptr) return true;
-
         queue<TreeNode*> q;
         q.push(root);
 
@@ -20,7 +10,7 @@ public:
             TreeNode* node = q.front();
             q.pop();
 
-            if (node == nullptr) {
+            if (node == NULL) {
                 nullFound = true;
             }
             else {
