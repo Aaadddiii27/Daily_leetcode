@@ -1,19 +1,11 @@
-﻿/*
-LeetCode 112 - Path Sum
-
-Example:
-Input: root = [5,4,8,11,null,13,4,7,2,null,null,null,1], targetSum = 22
-Output: true
-*/
-
-class Solution {
+﻿class Solution {
 public:
     bool hasPathSum(TreeNode* root, int targetSum) {
-        if (root == nullptr) return false;
+        if (root == NULL) return false;
 
         targetSum -= root->val;
 
-        if (root->left == nullptr && root->right == nullptr) {
+        if (root->left == NULL && root->right == NULL) {
             return targetSum == 0;
         }
 

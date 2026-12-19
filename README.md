@@ -134,6 +134,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 993 | Cousins in Binary Tree | [View](BinaryTree/993_Cousins%20in%20Binary%20Tree.cpp) |
 | 1339 | Maximum Product of Splitted Binary Tree | [View](BinaryTree/1339_Maximum%20Product%20of%20Splitted%20Binary%20Tree.cpp) |
 | 958 | Check Completeness of a Binary Tree | [View](BinaryTree/958_Check%20Completeness%20of%20a%20Binary%20Tree.cpp) |
+| 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
+| 987 | Vertical Order Traversal of a Binary Tree | [View](BinaryTree/987_Vertical%20Order%20Traversal%20of%20a%20Binary%20Tree.cpp) |
+| 538 | Convert BST to Greater Tree | [View](BinaryTree/538_Convert%20BST%20to%20Greater%20Tree.cpp) |
 
 ---
 
