@@ -1,22 +1,12 @@
-﻿/*
-LeetCode 230 - Kth Smallest Element in a BST
-
-Example:
-Input: root = [3,1,4,null,2], k = 1
-Output: 1
-*/
-
-class Solution {
+﻿class Solution {
 public:
     int count = 0;
     int ans = 0;
 
     void inorder(TreeNode* root, int k) {
-        if (root == nullptr || count >= k) return;
+        if (root == NULL) return;
 
         inorder(root->left, k);
-
-        if (count >= k) return;
 
         count++;
 
@@ -29,7 +19,11 @@ public:
     }
 
     int kthSmallest(TreeNode* root, int k) {
+        count = 0;
+        ans = 0;
+
         inorder(root, k);
+
         return ans;
     }
 };

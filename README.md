@@ -137,6 +137,9 @@ My daily practice of Data Structures and Algorithms through LeetCode, with solut
 | 112 | Path Sum | [View](BinaryTree/112_Path%20Sum.cpp) |
 | 987 | Vertical Order Traversal of a Binary Tree | [View](BinaryTree/987_Vertical%20Order%20Traversal%20of%20a%20Binary%20Tree.cpp) |
 | 538 | Convert BST to Greater Tree | [View](BinaryTree/538_Convert%20BST%20to%20Greater%20Tree.cpp) |
+| 1022 | Sum of Root To Leaf Binary Numbers | [View](BinaryTree/1022_Sum%20of%20Root%20To%20Leaf%20Binary%20Numbers.cpp) |
+| 2583 | Kth Largest Sum in a Binary Tree | [View](BinaryTree/2583_Kth%20Largest%20Sum%20in%20a%20Binary%20Tree.cpp) |
+| 230 | Kth Smallest Element in a BST | [View](BinaryTree/230_Kth%20Smallest%20Element%20in%20a%20BST.cpp) |
 
 ---
 
